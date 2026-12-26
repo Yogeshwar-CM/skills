@@ -31,7 +31,7 @@ Or open a skill, copy it, and paste it into any AI chat.
 
 ## Add a new one
 
-1. Copy `templates/SKILL.md` to `skills/your-skill-name/SKILL.md`. The folder name and `name` must match.
+1. Copy `templates/TEMPLATE.md` to `skills/your-skill-name/SKILL.md`. The folder name and `name` must match.
 2. Write it. Put paste-ready text in a ` ```prompt ` block.
 3. Push to `main`. The website updates by itself in about a minute.
 
