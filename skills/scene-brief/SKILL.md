@@ -44,7 +44,7 @@ Write SCENE_CONTRACT.md for [game], one page, so any scene can be built without 
 - Which files a scene may create, and which it must never touch
 - The exact interface a scene returns to the game
 - Budgets: objects drawn, texture size, total download, frame time
-- Where free materials may come from, and where to write down the credit
+- Which materials in the project folder a scene may use, and where to write down the credit
 Then build one small test scene that follows it, to prove the contract works.
 ```
 
