@@ -39,6 +39,8 @@ You can do all of this on github.com, no tools needed. The build stops if someth
 
 To preview on your computer: `npm install`, `npm run build`, then open `_site/index.html` through any local web server.
 
+The live site counts visits and copy taps anonymously with [GoatCounter](https://www.goatcounter.com), with no cookies. If you publish your own copy, remove `site/stats.js` or put in your own account.
+
 ## License
 
 [MIT](LICENSE) for the text and code. The fonts in `site/fonts` have their own [open licenses](site/fonts).

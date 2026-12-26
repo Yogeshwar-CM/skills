@@ -15,6 +15,7 @@ const load = (src) => { if (!files.has(src)) files.set(src, fetch(src).then((r) 
 document.querySelectorAll('.copyfile').forEach((b) => ['pointerenter', 'focus', 'touchstart'].forEach((e) => b.addEventListener(e, () => load(b.dataset.src), { passive: true })));
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('button'); if (!b) return;
+  if (window.stat && /\bcopy/.test(b.className)) window.stat('skills: copy on ' + (location.pathname.split('/')[2] || 'home'));
   if (b.classList.contains('copy')) copy(b.closest('.prompt').querySelector('pre').textContent);
   else if (b.classList.contains('copythis')) copy(document.getElementById(b.dataset.id).value);
   else if (b.classList.contains('copyfile')) { const t = await load(b.dataset.src); if (t) copy(t); else say('Could not load the file. Try again.'); }

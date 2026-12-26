@@ -51,6 +51,7 @@ ${body}
 </main>
 <footer><p>Free to use and change. Made while building <a href="${GAME}">Moonfang Dojo</a>, which you can play in the browser.</p><p><a href="${REPO}">Star or copy it on GitHub</a></p></footer>
 <div class="toast" role="status" aria-live="polite"></div>
+<script src="${up}stats.js"></script>
 <script src="${up}site.js"></script>
 </body>
 </html>
